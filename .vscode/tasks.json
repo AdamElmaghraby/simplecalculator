@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run frontend + backend",
+			"type": "shell",
+			"command": "Start-Job -ScriptBlock { Set-Location backend; go run . } | Out-Null; Set-Location frontend; npm run dev",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
